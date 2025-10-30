@@ -1,0 +1,5 @@
+/* Hedera Arena Wars - Tailwind CSS based styling */
+
+#root {
+  @apply w-full h-full;
+}
